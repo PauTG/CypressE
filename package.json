@@ -1,0 +1,12 @@
+{
+  "name": "ejercicio-epam",
+  "version": "1.0.0",
+  "scripts": {
+    "test:chrome": "cypress run --browser chrome",
+    "test:firefox": "cypress run --browser firefox",
+    "test:edge": "cypress run --browser edge"
+  },
+  "devDependencies": {
+    "cypress": "^15.12.0"
+  }
+}
